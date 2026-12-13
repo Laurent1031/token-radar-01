@@ -67,26 +67,26 @@ body {
 
 /* Lede */
 .lede {
-  display: grid; grid-template-columns: 1fr 340px; gap: 28px;
-  padding: 26px 0 22px;
+  display: grid; grid-template-columns: 1fr; gap: 12px;
+  padding: 16px 0 12px;
 }
-.lede h1 { font-size: 27px; line-height: 1.25; margin: 0 0 8px; font-weight: 650; }
+.lede h1 { font-size: 23px; line-height: 1.25; margin: 0 0 8px; font-weight: 650; }
 .lede p { margin: 0; color: var(--muted); max-width: 56ch; }
-.facts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
 .fact {
   background: var(--panel); border: 1px solid var(--line-soft); border-radius: var(--radius);
   padding: 10px 12px; display: flex; flex-direction: column; gap: 2px;
 }
 .fact span { color: var(--faint); font-size: 12px; }
-.fact b { font-size: 19px; font-variant-numeric: tabular-nums; }
+.fact b { font-size: 16px; font-variant-numeric: tabular-nums; }
 .fact b.num { font-size: 17px; text-align: left; }
 
 /* Calibration band */
-.calib { padding: 16px 20px 14px; border-top: 2px solid var(--signal-dim); }
+.calib { padding: 10px 16px 8px; border-top: 2px solid var(--signal-dim); }
 .calib-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
 .calib-head h2 { margin: 0; font-size: 16px; font-weight: 650; }
 .calib-grid {
-  display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin: 12px 0 10px;
+  display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin: 8px 0 6px;
 }
 .calib-grid .fact { background: var(--panel-2); }
 .calib p { margin: 6px 0 0; max-width: 96ch; }
@@ -94,7 +94,7 @@ body {
 /* Controls */
 .controls {
   display: flex; flex-wrap: wrap; gap: 16px; align-items: end;
-  padding: 14px 16px; margin-bottom: 16px;
+  padding: 10px 14px; margin-bottom: 10px;
   background: var(--panel); border: 1px solid var(--line-soft); border-radius: var(--radius);
 }
 .field { display: flex; flex-direction: column; gap: 5px; }
@@ -123,7 +123,7 @@ body {
 }
 .table-wrap { overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; font-size: 14px; }
-caption { text-align: left; padding: 12px 16px 4px; }
+caption { text-align: left; padding: 8px 16px 2px; }
 thead th {
   text-align: left; color: var(--faint); font-weight: 600; font-size: 12px;
   text-transform: uppercase; letter-spacing: 0.05em;
@@ -133,7 +133,7 @@ thead th button {
   background: none; border: 0; color: inherit; font: inherit; cursor: pointer; padding: 0;
   text-transform: inherit; letter-spacing: inherit;
 }
-tbody td { padding: 8px 12px; border-bottom: 1px solid var(--line-soft); vertical-align: middle; }
+tbody td { padding: 5px 12px; border-bottom: 1px solid var(--line-soft); vertical-align: middle; }
 tbody tr { cursor: pointer; }
 tbody tr:nth-child(even) { background: rgba(255, 255, 255, 0.014); }
 tbody tr:hover { background: #182230; }

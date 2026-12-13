@@ -189,8 +189,7 @@
         el('div', { class: 'fact' }, el('span', { text: 'Categories with a live book' }), el('b', { class: 'num', text: String(c.categories_covered || 0) })),
         el('div', { class: 'fact' }, el('span', { text: 'Board grades' }), el('b', { class: 'num', text: 'A ' + grades.A + ' · B ' + grades.B + ' · C ' + grades.C + ' · D ' + grades.D }))
       ),
-      el('p', { class: 'sub', text: c.method || '' }),
-      el('p', { class: 'sub', text: 'Read a row as: the mid is the price, the range is the peer book\u2019s own disagreement, and the grade is how much of that book sits near the protocol\u2019s own scale. A wide range at grade C is the model declining to fake precision.' })
+      el('p', { class: 'sub', text: (c.method || '') + ' Read a row as: mid is the price, range is the peer book\u2019s disagreement, grade is its depth near this scale.' })
     );
   }
 
